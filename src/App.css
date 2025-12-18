@@ -1,0 +1,250 @@
+:root{
+  --leaf-green:#2f7a3e;
+  --light-green:#dff0d8;
+  --muted:#4b4b4b;
+}
+body{ font-family: Inter, system-ui, Arial; background: linear-gradient(180deg,#eefaf0,#f7fff8); color:#123; margin:0; }
+.header{ display:flex; align-items:center; justify-content:space-between; padding:18px 28px; background: rgba(255,255,255,0.6); border-bottom:1px solid #e6efe6; }
+.header h1{ margin:0; color:var(--leaf-green); }
+.header nav a{ margin-right:10px; color:var(--muted); text-decoration:none; }
+.container{ padding:28px; max-width:1100px; margin:0 auto; }
+.hero{ display:flex; gap:20px; align-items:center; }
+.hero-left{ flex:1; background: white; padding:20px; border-radius:12px; box-shadow: 0 6px 18px rgba(46,128,56,0.06); }
+.hero-right{ width:360px; display:flex; align-items:center; justify-content:center; }
+.leaf-card{ width:320px; text-align:center; }
+.scene{ perspective:1000px; }
+.card{ width:280px; height:280px; position:relative; transform-style:preserve-3d; transition: transform 0.9s; margin:0 auto; }
+.scene:hover .card{ transform: rotateY(180deg) translateY(-6px); }
+.face{ position:absolute; width:100%; height:100%; backface-visibility:hidden; border-radius:12px; overflow:hidden; display:flex; align-items:center; justify-content:center; flex-direction:column; box-shadow: 0 8px 18px rgba(0,0,0,0.08); }
+.face img{ width:80%; height:auto; display:block; transform: translateZ(40px); }
+.face.front{ background: linear-gradient(180deg,#ffffff,#e8fff0); }
+.face.back{ background: linear-gradient(180deg,#fff6f6,#fff2f2); transform: rotateY(180deg); }
+.label{ margin-top:10px; font-weight:600; color:var(--leaf-green); }
+.caption{ font-size:13px; color:#666; margin-top:12px; }
+.card-form{ background:#fff; padding:18px; border-radius:12px; box-shadow: 0 6px 18px rgba(0,0,0,0.04); max-width:600px; }
+input{ display:block; width:100%; margin:8px 0; padding:10px; border-radius:8px; border:1px solid #ddd; }
+button{ padding:10px 14px; border-radius:8px; cursor:pointer; background:var(--leaf-green); color:white; border:none; }
+.btn-google{ background:#fff; border:1px solid #ddd; color:#444; padding:8px 12px; border-radius:8px; cursor:pointer; }
+.status-box{ margin-top:12px; background:#f7fff7; border:1px solid #e5f3e6; padding:10px; border-radius:8px; }
+.footer{ padding:12px 28px; text-align:center; color:#777; }
+/* ===============================
+   GLOBAL THEME VARIABLES
+   =============================== */
+
+:root {
+  --leaf-green: #2f7a3e;
+  --leaf-green-dark: #256a35;
+  --leaf-bg: linear-gradient(180deg, #eefaf0, #f7fff8);
+  --card-bg: #ffffff;
+  --border-soft: #d8f0df;
+  --text-dark: #123;
+  --muted: #4b4b4b;
+}
+
+/* ===============================
+   BASE RESET
+   =============================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Arial, sans-serif;
+  background: var(--leaf-bg);
+  color: var(--text-dark);
+}
+
+/* ===============================
+   PAGE LAYOUT (ALL PAGES)
+   =============================== */
+
+.page,
+.login-container,
+.register-container,
+ .leafgan-bg
+ {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px 16px;
+}
+.leafgan-bg .card {
+  max-width: 1000px;
+ /* min-height: 450px;*/
+  padding: 42px;
+}
+
+/* ===============================
+   CARD (ALL FORMS & PIPELINES)
+   =============================== */
+
+.card,
+.card-form {
+  width: 100%;
+  max-width: 480px;
+  background: var(--card-bg);
+  padding: 26px;
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(47, 122, 62, 0.18);
+  text-align: center;
+}
+
+.card h1,
+.card h2,
+.card h3,
+.card-form h3 {
+  margin-top: 0;
+  color: var(--leaf-green);
+}
+
+/* ===============================
+   INPUTS
+   =============================== */
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="file"] {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: 1px solid #d6e8dc;
+  font-size: 14px;
+  background: #f9fffb;
+}
+
+input[type="file"] {
+  border: 2px dashed #cfe8d4;
+  cursor: pointer;
+}
+
+/* ===============================
+   BUTTONS
+   =============================== */
+
+button {
+  width: 100%;
+  margin-top: 14px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(47, 122, 62, 0.35);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Secondary / Next button */
+button.next {
+  background: #ffffff;
+  color: var(--leaf-green);
+  border: 2px solid var(--border-soft);
+}
+
+button.next:hover {
+  background: var(--leaf-green);
+  color: white;
+}
+
+/* ===============================
+   STATUS / MESSAGES
+   =============================== */
+
+.status,
+p {
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.status.success {
+  color: #1f7a3f;
+}
+
+.status.error {
+  color: #b91c1c;
+}
+
+/* ===============================
+   STEPS (PIPELINE)
+   =============================== */
+
+.steps {
+  display: flex;
+  gap: 8px;
+  margin: 18px 0;
+}
+
+.step {
+  flex: 1;
+  padding: 8px;
+  border-radius: 999px;
+  background: #edf6ef;
+  font-size: 13px;
+  color: #678;
+}
+
+.step.active {
+  background: linear-gradient(135deg, #2f7a3e, #3da35a);
+  color: white;
+  font-weight: 600;
+}
+
+/* ===============================
+   PROGRESS BAR
+   =============================== */
+
+.progress {
+  width: 100%;
+  height: 10px;
+  background: #e6f3ea;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-top: 14px;
+}
+
+.progress .bar {
+  height: 100%;
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+}
+
+/* ===============================
+   LINKS
+   =============================== */
+
+a,
+span.link {
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* ===============================
+   RESPONSIVE
+   =============================== */
+
+@media (max-width: 520px) {
+  .card,
+  .card-form {
+    padding: 20px;
+  }
+
+  .steps {
+    flex-direction: column;
+  }
+}

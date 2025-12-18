@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.btn-primary {
+  @apply bg-green-600 hover:bg-green-500 px-6 py-2 rounded-xl font-semibold transition shadow-lg;
+}
