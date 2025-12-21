@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/leafgan-frontend/static/css/main.3c7adfb0.css",
+    "main.js": "/leafgan-frontend/static/js/main.3100bb81.js",
+    "static/media/healthy.png": "/leafgan-frontend/static/media/healthy.001efb764dc785a77ee8.png",
+    "static/media/des.png": "/leafgan-frontend/static/media/des.03c4fe913a81f4b0dd56.png",
+    "index.html": "/leafgan-frontend/index.html",
+    "main.3c7adfb0.css.map": "/leafgan-frontend/static/css/main.3c7adfb0.css.map",
+    "main.3100bb81.js.map": "/leafgan-frontend/static/js/main.3100bb81.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3c7adfb0.css",
+    "static/js/main.3100bb81.js"
+  ]
+}
